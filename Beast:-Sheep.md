@@ -9,7 +9,7 @@ _Tier 0? • Medium(3) • Beast_
 | 9 | 3 | 16 | 3 |
 
 ### Skills
-__+3 :__ Athletics • Will
+__+3 :__ Athletics • Will  
 __+2 :__ Perception • _Beast_
 
 ### Weapons/Attacks
