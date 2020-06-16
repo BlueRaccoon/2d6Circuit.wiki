@@ -28,7 +28,7 @@ Ignore most Difficult Terrain
 __[↻] Intercept :__  
 Take an attack intended for an adjacent ally. You may use a Shield as part of the same reaction.  
 __[↻] Rebuff :__  
-When a target of similar size moves through a space you threaten, you may ♣Attack (with any weapon dealing 3 or less damage). On hit, you interrupt the target's movement and Push them 1m back.  
+When a target of similar size moves through a space you threaten, you may ♣Attack (with any weapon dealing <=3 base damage). On hit, you interrupt the target's movement and Push them 1m back.  
 __[↻] Counter  :__  
 After being hit in Close Quarters, make a Brawl Attack against your attacker.  
 
