@@ -6,10 +6,10 @@ _Tier 0? • Medium(3) • Beast_
 | :--: | :--: | :--: | :--: |
 | 3 | 2 | 3 | 1 |
 | **✚ Health** | **⛨ Armor** | **⤩ Defense** | **♞ Speed** |
-| 9 | 3 | 16 | 3 |
+| 9 | 3R | 9 | 4 |
 
 ### Skills
-__+3 :__ Athletics • Will  
+__+4 :__ Athletics • Will  
 __+2 :__ Perception • _Beast_
 
 ### Weapons/Attacks
