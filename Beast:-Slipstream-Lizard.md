@@ -44,6 +44,7 @@ Turn a normal attack into a Sucker Punch. The attack has Advantage and Stuns on 
 _Save vs Stun: ♥Endure vs Attack Roll_
 
 ### Magic
+__Mana__: 4 Distortion
 
 __[T2•Dis] Size Warp :__
 <br> ◆ Create and leap through a special portal (leading up to 4m away). When leaving the portal, you are a new size (between Tiny/0 and Large/4). You do not recover Health, Mana, or Strain from rest while size-shifted (as though Concentrating)
