@@ -5,8 +5,8 @@ _Tier 0? • Medium(3) • Beast_
 |**♣ Body**|**♠ Grace**|**♥ Heart**|**♦ Mind**| 
 | :--: | :--: | :--: | :--: |
 | 3 | 2 | 3 | 1 |
-| **✚ Health** | **⛨ Armor** | **⤩ Defense** | **♞ Speed** |
-| 9 | 3R | 9 | 4 |
+| **✚ Health** | **⛨ Armor** | **⤩ Defense** | **♞ Size** |
+| 9 | 3R | 9 | 3 |
 
 ### Skills
 __+4 :__ Athletics • Will  
