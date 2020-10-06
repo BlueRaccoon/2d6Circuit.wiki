@@ -15,7 +15,7 @@ __+2 :__ Perception • _Beast_
 ### Weapons/Attacks
 |_bonus_|_weapon_|_damage_|_range_|_features_|
 |:--:|:--:|:--:|:--:|:--:|
-|+7| Hoof Kick | 2:3 | Melee<br>Close | Unarmed |
+|+7| Hoof Kick | 2(3) | Melee<br>Close | Unarmed |
 
 ### Traits/Techniques
 __[Trait] Robust Wool :__  
